@@ -1,0 +1,25 @@
+{
+  "name": "noveltrans",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www",
+    "login": "node ./bin/login.js",
+    "run": "node ./bin/run.js",
+    "scrape": "node ./bin/run.js --scrape-only",
+    "translate": "node ./service/translator.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.1",
+    "adm-zip": "^0.6.0",
+    "axios": "^1.16.0",
+    "cheerio": "^1.2.0",
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "form-data": "^4.0.5",
+    "morgan": "^1.11.0",
+    "playwright": "^1.59.1"
+  }
+}

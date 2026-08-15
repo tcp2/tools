@@ -1,0 +1,19 @@
+{
+  "_doc": {
+    "chapters": "Có 4 dạng: 'latest' (chỉ chương mới nhất) | 'all' | [3, 5, 7] (mảng số chương cụ thể) | { from: 10, to: 20 } (khoảng)",
+    "bookId": "Optional. Nếu có, skip search. Lấy từ URL qidian, ví dụ https://www.qidian.com/book/1037689739/ → bookId = '1037689739'",
+    "force": "Optional bool. true = dịch lại dù file đã tồn tại"
+  },
+  "novels": [
+    {
+      "name": "万蛊之王",
+      "author": "千蛊问道",
+      "bookId": "1049859148",
+      "chapters": {
+        "from": 1,
+        "to": 43
+      },
+      "force": false
+    }
+  ]
+}

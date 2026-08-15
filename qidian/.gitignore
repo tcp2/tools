@@ -1,0 +1,14 @@
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+/node_modules
+.claude
+yarn.lock
+package-lock.json
+.env*
+/output
+/input
+/auth
+/cache/screenshots
